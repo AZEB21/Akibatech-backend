@@ -206,6 +206,5 @@ Actual before-and-after EXPLAIN ANALYZE output and the observed execution-plan c
 - Automatic updated_at trigger.
 - Pagination and filtering.
 
-## 11. Author
 
-Developed as part of the Phase 2 Capstone Project.
+
